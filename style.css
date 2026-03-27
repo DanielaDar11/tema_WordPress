@@ -1,0 +1,176 @@
+/*
+ Theme Name: Blog Simplu Modern
+ Author: Daniela Darii
+ Description: Tema modernă și elegantă pentru un blog
+ Version: 1.1
+*/
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f7f3;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* HEADER MODERN FLEX */
+header {
+  background: linear-gradient(90deg, #7e2200, #ff7f50);
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* container pentru titlu + nav */
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px 5px 30px;
+}
+
+/* titlu site */
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+
+/* slogan sub titlu */
+.tagline {
+  margin: 0;
+  padding: 0 30px 15px 30px;
+  font-style: italic;
+  font-size: 1.1em;
+  color: #fff;
+}
+
+/* NAV */
+nav {
+  margin: 0;
+}
+
+/* MENIU */
+.main-menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+.main-menu li {
+  display: inline-block;
+}
+
+/* butoane meniu */
+.main-menu a {
+  text-decoration: none;
+  color: #110000;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* hover frumos */
+.main-menu a:hover {
+  background: #ffffff;
+  color: #7e2200;
+  transform: translateY(-2px);
+}
+
+.content {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffd5b3;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}
+
+.post {
+  margin-bottom: 40px;
+}
+
+.post h2,
+.post h3,
+.post h4 {
+  color: #5c2a00;
+  margin-bottom: 15px;
+}
+
+.post p {
+  line-height: 1.75;
+  font-size: 1.1em;
+  color: #4a3f35;
+}
+
+.post-meta {
+  font-size: 13px;
+  color: #888;
+  margin: 8px 0;
+  font-style: italic;
+}
+
+.post-thumbnail img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.read-more {
+  display: inline-block;
+  background-color: #ff7f50;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 12px;
+  transition: background 0.3s ease;
+}
+
+.read-more:hover {
+  background-color: #000000;
+}
+
+.sidebar {
+  max-width: 320px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff2e6;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h3 {
+  margin-top: 0;
+  color: #000000;
+  border-bottom: 2px solid #ffce6b;
+  padding-bottom: 6px;
+}
+
+footer {
+  background-color: #f5c39b;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  font-size: 0.95em;
+}
+
+.comments-area {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 1px solid #ffce6b;
+}
+
+.comment {
+  background-color: #fff2e6;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
